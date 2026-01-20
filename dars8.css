@@ -1,0 +1,12 @@
+.ht{
+    width: 700px;
+    height: 600px;
+    background-color: whitesmoke;
+    border: 3px solid   blue;
+    border-radius: 25px;
+    margin: auto }
+    .bot{
+    color: blue;
+    text-align: center;
+    }
+
